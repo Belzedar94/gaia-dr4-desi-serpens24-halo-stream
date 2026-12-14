@@ -1,0 +1,234 @@
+{
+  "target_name": "Serpens-24 (Gaia DR4-DESI J1500+03)",
+  "audit_date_utc": "2026-12-14",
+  "candidate_orbit_anchor": {
+    "ra_deg": 225.0,
+    "dec_deg": 3.09,
+    "d_kpc": 24.58,
+    "dm": 16.954,
+    "pmra_masyr": 0.073,
+    "pmdec_masyr": -1.531,
+    "vrad_kms": -20.7,
+    "L_kpc_kms": [
+      -2263.5,
+      2495.4,
+      852.4
+    ],
+    "sense": "retrograde_polar (prograde MW disk has Lz=-1995 in right-handed Galactocentric frame)"
+  },
+  "catalogs_checked": {
+    "galstreams_mateu2023_plus_ibata2024": {
+      "total_tracks_checked": 217,
+      "tracks_with_6d_or_5d_L_scan": 88,
+      "matches_found": 0,
+      "min_dL_kpc_kms": 995.1,
+      "closest_track": {
+        "stream": "Jhelum-b.shipp2019",
+        "ra_mid": 352.63,
+        "dec_mid": -51.21,
+        "d_kpc": 13.2,
+        "pmra": 7.592,
+        "pmdec": -4.717,
+        "best_trial_rv": 200.0,
+        "min_dL_kpc_kms": 995.1,
+        "Lx": -2192.7,
+        "Ly": 2263.6,
+        "Lz": -112.7
+      },
+      "top_5_closest_in_L": [
+        {
+          "stream": "Jhelum-b.shipp2019",
+          "ra_mid": 352.63,
+          "dec_mid": -51.21,
+          "d_kpc": 13.2,
+          "pmra": 7.592,
+          "pmdec": -4.717,
+          "best_trial_rv": 200.0,
+          "min_dL_kpc_kms": 995.1,
+          "Lx": -2192.7,
+          "Ly": 2263.6,
+          "Lz": -112.7
+        },
+        {
+          "stream": "Leiptr.ibata2021",
+          "ra_mid": 82.79,
+          "dec_mid": -22.37,
+          "d_kpc": 7.07,
+          "pmra": 10.268,
+          "pmdec": -10.518,
+          "best_trial_rv": -360.0,
+          "min_dL_kpc_kms": 1055.5,
+          "Lx": -1280.8,
+          "Ly": 2830.2,
+          "Lz": 1043.1
+        },
+        {
+          "stream": "NGC288.ibata2021",
+          "ra_mid": 10.94,
+          "dec_mid": -23.94,
+          "d_kpc": 10.98,
+          "pmra": 4.065,
+          "pmdec": -5.442,
+          "best_trial_rv": -300.0,
+          "min_dL_kpc_kms": 1108.2,
+          "Lx": -1169.9,
+          "Ly": 2487.5,
+          "Lz": 1031.7
+        },
+        {
+          "stream": "M68.ibata2021",
+          "ra_mid": 188.34,
+          "dec_mid": -36.29,
+          "d_kpc": 4.11,
+          "pmra": -4.176,
+          "pmdec": 8.813,
+          "best_trial_rv": 400.0,
+          "min_dL_kpc_kms": 1344.7,
+          "Lx": -982.6,
+          "Ly": 2240.7,
+          "Lz": 531.8
+        },
+        {
+          "stream": "Jhelum-b.bonaca2019",
+          "ra_mid": 343.09,
+          "dec_mid": -50.48,
+          "d_kpc": 13.0,
+          "pmra": 6.604,
+          "pmdec": -4.901,
+          "best_trial_rv": 120.0,
+          "min_dL_kpc_kms": 1418.8,
+          "Lx": -1473.6,
+          "Ly": 2199.1,
+          "Lz": -288.3
+        }
+      ]
+    },
+    "lvdb_mw_dwarfs_and_gcs": {
+      "total_objects_checked": 372,
+      "objects_with_6d_kinematics": 255,
+      "matches_found": 0,
+      "multi_wrap_1p2gyr_progenitor_matches": 0,
+      "min_dL_kpc_kms": 2054.1,
+      "top_5_closest_in_L": [
+        {
+          "name": "NGC 5053",
+          "table": "gc_harris",
+          "ra": 199.112885,
+          "dec": 17.700251,
+          "d_kpc": 17.54,
+          "dL_kpc_kms": 2054.1,
+          "Lx": -2543.0,
+          "Ly": 1128.8,
+          "Lz": -655.5
+        },
+        {
+          "name": "Laevens 3",
+          "table": "gc_mw_new",
+          "ra": 316.72938,
+          "dec": 14.9844,
+          "d_kpc": 61.38,
+          "dL_kpc_kms": 2197.1,
+          "Lx": -4322.3,
+          "Ly": 1750.4,
+          "Lz": 669.7
+        },
+        {
+          "name": "Gran 4",
+          "table": "gc_mw_new",
+          "ra": 278.113,
+          "dec": -23.114,
+          "d_kpc": 23.33,
+          "dL_kpc_kms": 2264.6,
+          "Lx": -1079.2,
+          "Ly": 3297.8,
+          "Lz": -903.2
+        },
+        {
+          "name": "NGC 5024",
+          "table": "gc_harris",
+          "ra": 198.230209,
+          "dec": 18.168165,
+          "d_kpc": 18.5,
+          "dL_kpc_kms": 2399.3,
+          "Lx": -2610.5,
+          "Ly": 688.4,
+          "Lz": -687.5
+        },
+        {
+          "name": "Palomar 4",
+          "table": "gc_harris",
+          "ra": 172.318329,
+          "dec": 28.973373,
+          "d_kpc": 101.39,
+          "dL_kpc_kms": 2452.2,
+          "Lx": 100.8,
+          "Ly": 2141.7,
+          "Lz": 306.4
+        }
+      ]
+    },
+    "explicit_sky_and_literature_rivals_ruled_out": [
+      {
+        "name": "LMS-1 / Wukong (Yuan+2020, Malhan+2021)",
+        "reason": "13-25 deg North (Dec=+16..+31) AND prograde (Lz~-900 vs retrograde +852, dL=1869 kpc km/s)"
+      },
+      {
+        "name": "Sagittarius (Sgr) stream",
+        "reason": "d~51 kpc in this sector, pm~(-1.1,-0.5), L=(+365,-5188,-1013), 141 deg apart in L-space"
+      },
+      {
+        "name": "Palomar 5 (Pal 5)",
+        "reason": "d=21.9 kpc, pm=(-2.73,-2.65) prograde (3.0 mas/yr offset), RV=-58.6; core masked at r<0.75 deg"
+      },
+      {
+        "name": "Messier 5 (M5 / NGC 5904)",
+        "reason": "d=7.5 kpc, pm=(+4.09,-9.87) (>9 mas/yr offset), RV=+53.5; core masked at r<0.75 deg"
+      },
+      {
+        "name": "Cocytos (arXiv:2504.11687)",
+        "reason": "pm=(+1.10,-0.03) (1.8 mas/yr offset), [Fe/H]=-1.3, L=(-6977,+3117,+1029) (dL=4757 kpc km/s)"
+      },
+      {
+        "name": "Virgo Stellar Stream (VSS)",
+        "reason": "pm=(-5.24,-0.91) (5.3 mas/yr offset), ecc~0.8, r_peri~6 kpc, V_gsr~+140 km/s"
+      },
+      {
+        "name": "Wayfinding 21 streams (arXiv:2612.11672)",
+        "reason": "0/21 match; Schuylkill is 12 deg North (Dec=+14..+16, [Fe/H]=-1.37); Yaqui has pm=(-6.34,-0.38)"
+      },
+      {
+        "name": "Euclid DR1 / Beas / Via Machinae 3.0 / NGC 5024 (2612.13301, 2612.06135, 2509.08064, 2607.21934)",
+        "reason": "0 matches in sky, PM, distance, or angular momentum"
+      },
+      {
+        "name": "Triangulum / Pisces & Cetus-Palca",
+        "reason": "dL = 8059 kpc km/s (Triangulum), different sky hemisphere and opposite L"
+      }
+    ],
+    "cfa_simbad_batch_check": {
+      "stars_queried": 37,
+      "stream_paper_references": 0,
+      "known_non_stream_identifications": [
+        "CRTS J143734.7+025618 (Gaia DR4 3656394719527009920): general RR Lyrae variable catalog entry",
+        "2 general Gaia BHB catalog entries (2021A&A...654A.107C)",
+        "4 general LAMOST DR8 K-giant distance catalog entries (2023AJ....165..224Z)"
+      ]
+    },
+    "cfa_vizier_stream_catalogs": {
+      "catalogs_queried": [
+        "J/ApJ/967/89 (Ibata+2024)",
+        "J/ApJ/914/123 (Ibata+2021)",
+        "J/ApJ/926/107 (Malhan+2022)",
+        "J/ApJ/880/65 (Yang+2019)",
+        "J/ApJ/891/39"
+      ],
+      "stream_matches": 0,
+      "note": "Yang+2019 Dist<35 kpc in sector contains only Sagittarius Group 1"
+    },
+    "macrogrants_skydex": {
+      "findings_checked": 1003,
+      "mw_halo_stream_matches": 0
+    }
+  },
+  "gate_v0_verdict": "PASS_NOVEL_ZERO_MATCHES"
+}

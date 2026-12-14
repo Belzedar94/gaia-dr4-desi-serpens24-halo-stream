@@ -1,0 +1,4 @@
+potential,m_halo_msun,r_peri_kpc,r_apo_kpc,eccentricity,inclination_deg,energy_1e5_kms2,Lx_kpc_kms,Ly_kpc_kms,Lz_kpc_kms,Lperp_kpc_kms
+Light_0.75x,360000000000.0,16.25,23.84,0.1892,75.8,-0.6048,-2262.9,2494.6,852.1,3368.1
+Fiducial_1.00x,480000000000.0,14.46,22.3,0.2134,75.8,-0.8124,-2262.9,2494.6,852.1,3368.1
+Heavy_1.25x,600000000000.0,12.94,21.68,0.2522,75.8,-1.0201,-2262.9,2494.6,852.1,3368.1

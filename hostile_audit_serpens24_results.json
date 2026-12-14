@@ -1,0 +1,174 @@
+{
+  "test1_desi_unsliced": {
+    "n_desi_arc": 46025,
+    "feh_min": -3.989314204499589,
+    "feh_max": -1.60000683987214,
+    "alpha_footprint": 0.46295180722891566,
+    "no_cmd_pm035_on_rv20": 24,
+    "no_cmd_pm035_off_rv20": 5,
+    "no_cmd_pm035_z_spatial": 5.689517957518207,
+    "no_cmd_pm035_on_rv_sideband": 3,
+    "no_cmd_pm035_z_rv_spike": 9.946936975342332,
+    "no_pm_no_cmd_on_rv20": 1554,
+    "no_pm_no_cmd_off_rv20": 3120,
+    "no_pm_no_cmd_z": 2.3455838082858267,
+    "mix_mle_mu": 1.1642625466737826,
+    "mix_mle_sigma_v_int": 6.935214381917205,
+    "mix_mle_sigma_ci68": [
+      5.9,
+      8.2
+    ],
+    "mix_mle_f_stream": 0.8968898461442866
+  },
+  "test2b_dr4_sensitivity": [
+    {
+      "cut": "dPM<0.28 + CMD(0.11) + logg<3.6 [ALL]",
+      "ON": 30,
+      "OFF": 4,
+      "Z": 7.21
+    },
+    {
+      "cut": "dPM<0.28 + CMD(0.11) NO logg [ALL]",
+      "ON": 67,
+      "OFF": 64,
+      "Z": 5.25
+    },
+    {
+      "cut": "dPM<0.22 + CMD(0.11) + logg [ALL]",
+      "ON": 30,
+      "OFF": 2,
+      "Z": 7.76
+    },
+    {
+      "cut": "dPM<0.35 + CMD(0.11) + logg [ALL]",
+      "ON": 31,
+      "OFF": 8,
+      "Z": 6.5
+    },
+    {
+      "cut": "dPM<0.28 + CMD(0.16) + logg [ALL]",
+      "ON": 35,
+      "OFF": 8,
+      "Z": 7.1
+    },
+    {
+      "cut": "dPM<0.28 + CMD(0.11) + logg [NON-DESI]",
+      "ON": 13,
+      "OFF": 4,
+      "Z": 4.03
+    },
+    {
+      "cut": "dPM<0.28 + CMD(0.11) NO logg [NON-DESI]",
+      "ON": 46,
+      "OFF": 61,
+      "Z": 3.02
+    },
+    {
+      "cut": "dPM<0.35 + CMD(0.11) + logg [NON-DESI]",
+      "ON": 14,
+      "OFF": 8,
+      "Z": 3.34
+    },
+    {
+      "cut": "dPM<0.28 + RGB ONLY + logg [NON-DESI]",
+      "ON": 11,
+      "OFF": 4,
+      "Z": 3.53
+    },
+    {
+      "cut": "dPM<0.28 + BHB ONLY [NON-DESI]",
+      "ON": 2,
+      "OFF": 0,
+      "Z": 2.22
+    }
+  ],
+  "test2b_pm_grid_exact": {
+    "n_grid": 110,
+    "all_max_z": 2.65472689285889,
+    "all_frac_ge3": 0.0,
+    "nd_max_z": 1.630104712016697,
+    "nd_frac_ge3": 0.0
+  },
+  "test5_chemistry": {
+    "n_rgb": 21,
+    "n_bhb": 3,
+    "rgb_feh_min": -2.241282128569493,
+    "rgb_feh_med": -1.884773213775729,
+    "rgb_feh_max": -1.670726408715729,
+    "rgb_feh_sigma_int": 0.11469746496004049,
+    "rgb_feh_dchi2_vs_gc005": 9.022234307979595,
+    "rgb_afe_med": 0.5516687748965997,
+    "rgb_afe_iqr": 0.11083889118773194,
+    "field_rgb_afe_med": 0.5595582710707072,
+    "field_rgb_afe_n": 3614,
+    "afe_vs_field_mw_p": 0.8440224260432286,
+    "afe_feh_slope": -0.16496357793161948,
+    "afe_feh_slope_p": 0.40251844941623804
+  },
+  "test6_delve_msto": {
+    "all21_on": 3850,
+    "all21_exp": 3795.7313019298062,
+    "all21_delta": 54.26869807019375,
+    "all21_sigma": 76.93686984380706,
+    "all21_z": 0.7053665970602525,
+    "clean13_on": 2908,
+    "clean13_exp": 2853.9809596361356,
+    "clean13_delta": 54.019040363864406,
+    "clean13_sigma": 68.57095720838487,
+    "clean13_z": 0.7877830872289318,
+    "n_rgb_in_21": 21,
+    "n_rgb_in_13": 14
+  },
+  "ra_slice_stats": [
+    {
+      "ra_bin": "208-216",
+      "n_dr4_mem": 4,
+      "n_desi_mem": 2,
+      "n_nondesi_dr4": 3,
+      "med_phi2_desi": -0.3283353822173486,
+      "med_phi2_nondesi": -1.1329371997424056,
+      "raw_desi_N_vs_S": "1149/1906",
+      "raw_dr4_N_vs_S": "268/561"
+    },
+    {
+      "ra_bin": "216-224",
+      "n_dr4_mem": 9,
+      "n_desi_mem": 9,
+      "n_nondesi_dr4": 2,
+      "med_phi2_desi": 0.1897677770691785,
+      "med_phi2_nondesi": 1.3039755848978962,
+      "raw_desi_N_vs_S": "1008/2535",
+      "raw_dr4_N_vs_S": "385/624"
+    },
+    {
+      "ra_bin": "224-232",
+      "n_dr4_mem": 10,
+      "n_desi_mem": 8,
+      "n_nondesi_dr4": 5,
+      "med_phi2_desi": -0.7622695882849101,
+      "med_phi2_nondesi": -0.7372622897151475,
+      "raw_desi_N_vs_S": "778/1811",
+      "raw_dr4_N_vs_S": "343/672"
+    },
+    {
+      "ra_bin": "232-240",
+      "n_dr4_mem": 10,
+      "n_desi_mem": 5,
+      "n_nondesi_dr4": 6,
+      "med_phi2_desi": -0.4412241588308438,
+      "med_phi2_nondesi": 0.9521112000161792,
+      "raw_desi_N_vs_S": "967/1659",
+      "raw_dr4_N_vs_S": "407/795"
+    },
+    {
+      "ra_bin": "240-246",
+      "n_dr4_mem": 1,
+      "n_desi_mem": 0,
+      "n_nondesi_dr4": 1,
+      "med_phi2_desi": null,
+      "med_phi2_nondesi": 1.6374809118838312,
+      "raw_desi_N_vs_S": "625/696",
+      "raw_dr4_N_vs_S": "480/881"
+    }
+  ]
+}
