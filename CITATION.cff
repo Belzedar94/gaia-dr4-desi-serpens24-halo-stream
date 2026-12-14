@@ -6,6 +6,7 @@ authors:
     given-names: "David"
     alias: "@noemascope"
 version: "1.0.0"
+doi: "10.5281/zenodo.25211494"
 date-released: "2026-12-14"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/Belzedar94/gaia-dr4-desi-serpens24-halo-stream"

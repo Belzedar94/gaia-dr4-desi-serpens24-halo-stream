@@ -1,6 +1,8 @@
 # Serpens-24 (`Gaia DR4–DESI J1500+03`): A 37° Retrograde Polar Outer-Halo Milky Way Stellar Stream at $d = 24.6$ kpc
 
 **100% Offline Reproducible P2 Verification Bundle (`v1.0.0`, 2026-12-14)**  
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25211494  
+**SkyDex:** https://skydex.org/gaia-dr4-desi-serpens24-halo-stream  
 **Discoverer:** David Jiménez Alba (`@noemascope` / `@Belzedar94`)  
 **Calibrated Scale (`DISCOVERY_CLASSIFICATION_SCALE.md` v1.0):**
 - **Stream Discovery Claim:** **`S · E2 · [OBJ]`** (previously uncataloged ~37° / ~15 kpc retrograde polar outer-halo Milky Way stellar stream at $d = 24.6 \pm 1.2\text{ kpc}$)
